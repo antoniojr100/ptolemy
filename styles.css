@@ -1,0 +1,68 @@
+body{
+    background-color: #ffaa00;
+    margin: 0 auto;
+    font-family:monospace;
+}
+.wrapper{
+    width: 80%;
+    margin: 0 auto;
+}
+
+ul{
+    padding: 0;
+    list-style-type: none;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(10, 10, 10);
+}
+
+h1{
+    font-size: 64px;
+}
+
+h2{
+    font-size: 48px;
+}
+
+a, p{
+    font-size: 28px;
+}
+
+h1, h2, a, p{
+    text-align: center;
+}
+
+#main-image{
+    width: 80%;
+    margin: auto;
+}
+
+img{
+    width: 100%;
+}
+
+#images{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.image-container{
+    width: 45%;
+    margin: 0 auto;
+}
+
+#videos{
+    display: flex;
+    align-items: center;
+}
+
+iframe{
+    width: 65%;
+    margin: 0 auto;
+}
